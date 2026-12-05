@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.webm
+.preview/
